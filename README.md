@@ -1,0 +1,1 @@
+# Politica_de_Privacidade_ZZZ_Companion_APP
